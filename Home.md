@@ -29,20 +29,13 @@
 
 ## Навигация по Wiki
 
-### За потребители:
 - **[Инсталация](Installation)**
-- **[Настройки](Settings)**
-- **[Работа с поръчки](Order-Management)**
-- **[Отстраняване на проблеми](Troubleshooting)**
-
-### За администратори:
-- **[Администраторски функции](Admin-Features)**
-- **[Bulk операции](Bulk-Operations)**
-- **[Мониторинг и логове](Monitoring-Logs)**
+- **[Първоначална настройка](Initial-Setup)** - Конфигуриране на API данните
+- **[Конфигуриране на продукти](Product-Configuration)** - Настройка на тегла и параметри
+- **[Отстраняване на проблеми](Troubleshooting)** - Отстраняване на проблеми
 
 ## Получаване на помощ
 - 🐛 **Отчитане на бъгове:** [GitHub Issues](https://github.com/econt/econt-woo-opc-plugin/issues)
-- 📖 **Документация:** [Econt Developers](https://econt.com/developers/)
 
 ---
 **Последно обновление:** 29.08.2025 | **Версия:** 3.0.1
