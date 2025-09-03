@@ -298,19 +298,6 @@ echo "SSL: " . (is_ssl() ? 'Yes' : 'No') . "\n";
 - Правете backup преди обновяване
 - Следете release notes за breaking changes
 
-
-**✅ Performance проследяване:**
-```php
-// Измерете времето за API заявки
-$start_time = microtime(true);
-$response = $econt->api_request($data);
-$execution_time = microtime(true) - $start_time;
-
-if ($execution_time > 5) {
-    econt_debug_log('Slow API response', $execution_time . ' seconds');
-}
-```
-
 ---
 
 ## Помощ и поддръжка
