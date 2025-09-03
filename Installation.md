@@ -139,8 +139,6 @@ wp plugin list --status=active
 Следващи стъпки:
 1. **[Първоначална настройка](Initial-Setup)** - Конфигуриране на API данните
 2. **[Конфигуриране на продукти](Product-Configuration)** - Настройка на тегла
-3. **[Тест на интеграцията](Testing)** - Тестване на функционалността
-
 ---
 
 ## Поддръжка при инсталация
@@ -148,4 +146,3 @@ wp plugin list --status=active
 Ако имате проблеми с инсталацията:
 - 📧 Email: developers@econt.com
 - 🐛 GitHub Issues: [Създайте нов issue](https://github.com/econt/econt-woo-opc-plugin/issues/new)
-- 📖 Пълна документация: [DOCUMENTATION_BG.md](../DOCUMENTATION_BG.md)
