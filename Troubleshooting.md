@@ -305,4 +305,3 @@ echo "SSL: " . (is_ssl() ? 'Yes' : 'No') . "\n";
 Ако този гайд не реши вашия проблем:
 
 - 🔧 **Community Support:** [WordPress.org форуми](https://wordpress.org/support/plugin/deliver-with-econt/)
-- 📚 **Документация:** [Пълно ръководство](../DOCUMENTATION_BG.md)
