@@ -207,15 +207,6 @@ ID,Weight
 125,1.2
 ```
 
-**Метод 3: SQL заявка (за разработчици):**
-```sql
--- Задай тегло 0.5kg на всички продукти без тегло
-UPDATE wp_postmeta 
-SET meta_value = '0.5' 
-WHERE meta_key = '_weight' 
-AND (meta_value = '' OR meta_value IS NULL);
-```
-
 ## Валидация и тестване
 
 ### Debug информация:
@@ -265,8 +256,6 @@ define('ECONT_DEBUG', true);
 ## Следващи стъпки
 
 След настройка на продуктите:
-- **[Работа с поръчки](Order-Management)** - Управление на поръчките с Econt
-- **[Тестване](Testing)** - Тестване на интеграцията
 - **[Отстраняване на проблеми](Troubleshooting)** - Решаване на проблеми
 
 ## Поддръжка
@@ -274,4 +263,3 @@ define('ECONT_DEBUG', true);
 При въпроси относно продуктовата настройка:
 - 📧 **Email:** developers@econt.com
 - 🐛 **Issues:** [GitHub Issues](https://github.com/econt/econt-woo-opc-plugin/issues)
-- 📖 **Документация:** [Пълно ръководство](../DOCUMENTATION_BG.md)
