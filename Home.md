@@ -3,7 +3,11 @@
 # 📦 Econt WooCommerce Плъгин Wiki
 ## Официална документация за интеграция с Econt Express
 
-![Econt Logo](https://raw.githubusercontent.com/econt/econt-woo-opc-plugin/main/public/images/econt-logo.svg)
+<div align="center" width="100%">
+  <img src="https://raw.githubusercontent.com/econt/econt-woo-opc-plugin/main/public/images/econt-logo.svg" 
+       width="250" 
+       alt="Econt Logo" />
+  </div>
 
 ### 🚀 Превърнете вашия WooCommerce магазин в професионална доставна платформа!
 
