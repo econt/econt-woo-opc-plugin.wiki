@@ -13,7 +13,7 @@
 ### Опционални полета
 **Размери (Dimensions)** - препоръчително за точни калкулации:
 - **Дължина (Length)**
-- **Широчина (Width)** 
+- **Широчина (Width)**
 - **Височина (Height)**
 - Измерват се в сантиметри (cm)
 
@@ -29,6 +29,8 @@
    - Кликнете на **Shipping** таба
    - В полето **Weight** въведете теглото в kg
    - Опционално: Въведете размерите
+
+> 💡 **Важно:** Без правилно зададено тегло, Econt няма да може да калкулира цена за доставка
 
 3. **Пример за настройка:**
    ```
@@ -110,7 +112,7 @@
    - Не нуждае се от тегло
    - Служи само като контейнер
 
-2. **Дъщерните продукти:**  
+2. **Дъщерните продукти:**
    - Всеки трябва да има собствено тегло
    - Настройват се като обикновени прости продукти
 
@@ -123,7 +125,7 @@
 Bundle Weight = Sum of all included products
 ```
 
-**Опция 2: Фиксирано тегло**  
+**Опция 2: Фиксирано тегло**
 ```php
 Bundle Weight = Fixed weight (inc. packaging)
 ```
@@ -162,7 +164,7 @@ Total Weight: 1.1kg
 
 **Downloadable products:**
 - MP3, video файлове
-- PDF документи  
+- PDF документи
 - Software downloads
 
 ### Смесени колички:
@@ -195,7 +197,7 @@ Total for shipping: 0.8kg
 **Метод 1: Чрез WooCommerce:**
 1. **Products → All Products**
 2. Изберете продуктите с checkboxes
-3. **Bulk Actions → Edit** 
+3. **Bulk Actions → Edit**
 4. В **Weight** въведете стойността
 5. **Update**
 
@@ -230,7 +232,7 @@ define('ECONT_DEBUG', true);
 
 2. **Закръгляване:**
    - Закръглявайте нагоре до 50г
-   - 0.23kg → 0.25kg  
+   - 0.23kg → 0.25kg
 
 3. **Тестване:**
    - Тествайте калкулациите редовно
@@ -261,5 +263,5 @@ define('ECONT_DEBUG', true);
 ## Поддръжка
 
 При въпроси относно продуктовата настройка:
-- 📧 **Email:** developers@econt.com
+- 📧 **Email:** [support_integrations@econt.com](mailto:support_integrations@econt.com)
 - 🐛 **Issues:** [GitHub Issues](https://github.com/econt/econt-woo-opc-plugin/issues)
