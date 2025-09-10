@@ -112,6 +112,8 @@ console.log('Econt calculator loaded:', typeof EcontCalculator !== 'undefined');
 - Няма Waybill ID в админ панела
 - Клиентът не получава tracking номер
 
+*Проверете дали се показват Econt колони в админ панела за поръчки*
+
 #### Диагностика:
 ```php
 // Проверете дали Cash on Delivery е активиран
@@ -243,7 +245,7 @@ function configure_proxy_for_econt($args, $url) {
 
 #### Симптоми:
 - Бавно зареждане на checkout
-- Timeout при калкулиране на цени  
+- Timeout при калкулиране на цени
 - Високо CPU използване
 
 
@@ -255,7 +257,7 @@ function configure_proxy_for_econt($args, $url) {
 - WP Rocket, W3 Total Cache, WP Super Cache
 - **Решение:** Изключете кеширането на checkout страницата
 
-**🔍 Security плъгини:**  
+**🔍 Security плъгини:**
 - Wordfence, Sucuri, iThemes Security
 - **Решение:** Whitelist Econt API endpoints
 
