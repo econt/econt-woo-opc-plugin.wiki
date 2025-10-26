@@ -32,6 +32,8 @@
    - Кликнете "обнови сега" (update now)
    - Изчакайте процесът да завърши
 
+📸 ![Plugins](https://raw.githubusercontent.com/econt/econt-woo-opc-plugin/main/extracted_images/Plugin-version.png))
+
 ---
 
 ### 2. Проверка на настройките за доставка
@@ -40,26 +42,30 @@
 
 1. Влезте в **WooCommerce → Настройки → Доставка → Зони за доставка**
 
+📸 ![Shipping Zones](https://raw.githubusercontent.com/econt/econt-woo-opc-plugin/main/extracted_images/Shipping-zones.png)
+
 2. **Проверете дали съществува зона "България"**
    - Прегледайте таблицата със зони за доставка
    - Потърсете ред с "България" или "Bulgaria"
    - В колоната "Region(s)" трябва да пише "Bulgaria"
 
 ⚠️ **Ако зоната не съществува:**
-   - Кликнете "Add shipping zone"
-   - Въведете име: "България"
-   - В "Zone regions" изберете "Bulgaria"
-   - Запазете промените
+- Кликнете "Add shipping zone"
+- Въведете име: "България"
+- В "Zone regions" изберете "Bulgaria"
+- Запазете промените
 
 3. **Уверете се, че методът Еконт е добавен и активиран**
    - Кликнете върху името на зоната "България"
    - В секцията "Shipping methods" потърсете "Econt" или "Еконт"
    - Проверете дали превключвателят е включен (ON/Enabled)
 
+📸 ![Shipping Settings](https://raw.githubusercontent.com/econt/econt-woo-opc-plugin/main/extracted_images/Shipping-settings.png)
+
 ⚠️ **Ако методът не е добавен:**
-   - Кликнете "Add shipping method"
-   - Изберете "Econt"
-   - Активирайте метода
+- Кликнете "Add shipping method"
+- Изберете "Econt"
+- Активирайте метода
 
 ---
 
@@ -69,6 +75,8 @@
 
 1. Влезте в **WooCommerce → Настройки → Плащания**
 
+📸 ![Payments Settings](https://raw.githubusercontent.com/econt/econt-woo-opc-plugin/main/extracted_images/Payments-settings.png)
+
 2. **Проверете активните методи за плащане**
    - Прегледайте таблицата "Payment providers"
    - Потърсете методи със статус "Enabled" (Активиран)
@@ -77,18 +85,18 @@
 3. **Уверете се, че методите поддържат Еконт доставка**
 
 За всеки активен метод:
-   - Кликнете "Manage" или "Edit"
-   - Скролнете до секцията с ограничения за доставка
-   - Проверете полето "Enable for shipping methods"
-   - Уверете се, че е избран "Econt" или "Any shipping method"
-   - Запазете промените
+- Кликнете "Manage" или "Edit"
+- Скролнете до секцията с ограничения за доставка
+- Проверете полето "Enable for shipping methods"
+- Уверете се, че е избран "Econt" или "Any shipping method"
+- Запазете промените
 
 💡 **Специална проверка за "Cash on Delivery":**
 
 Този метод е особено важен за Еконт доставките:
-   - Отворете настройките на "Cash on delivery"
-   - Потвърдете, че е активиран
-   - В "Enable for shipping methods" трябва да е "Econt"
+- Отворете настройките на "Cash on delivery"
+- Потвърдете, че е активиран
+- В "Enable for shipping methods" трябва да е "Econt"
 
 ---
 
@@ -97,6 +105,8 @@
 **Стъпки:**
 
 1. Отидете в **Страници → Всички страници**
+
+📸 ![Pages List](https://raw.githubusercontent.com/econt/econt-woo-opc-plugin/main/extracted_images/Pages.png)
 
 2. **Намерете страницата Checkout / Плащане**
    - Потърсете страница с име: "Checkout", "Плащане" или "Поръчка"
@@ -111,9 +121,21 @@
    - Page Builder (Elementor, WPBakery, Divi и др.)
 
 5. **Проверете за WooCommerce Checkout блок/shortcode**
-   - За Gutenberg: Потърсете блок "Checkout" от WooCommerce
-   - За Classic Editor: Потърсете `[woocommerce_checkout]`
-   - За Page Builder: Потърсете WooCommerce Checkout widget
+
+   **За Gutenberg (Block Editor):**
+   - Потърсете блок "Checkout" от WooCommerce
+
+   📸 ![Gutenberg Checkout](https://raw.githubusercontent.com/econt/econt-woo-opc-plugin/main/extracted_images/Checkout-gutenberg.png)
+
+   **За Classic Editor:**
+   - Потърсете `[woocommerce_checkout]` shortcode
+
+   📸 ![Classic Checkout](https://raw.githubusercontent.com/econt/econt-woo-opc-plugin/main/extracted_images/Checkout-shortcode-classic.png)
+
+   **За Elementor Page Builder:**
+   - Потърсете WooCommerce Checkout widget
+
+   📸 ![Elementor Checkout](https://raw.githubusercontent.com/econt/econt-woo-opc-plugin/main/extracted_images/Checkout-Elementor.png)
 
 6. **Проверете за конфликтни checkout плъгини**
 
@@ -142,9 +164,9 @@
    - Обърнете внимание на предупреждения (warnings) с жълт цвят
 
 🔍 **Специално внимание на съобщения съдържащи:**
-   - "econt" или "Econt"
-   - "iframe"
-   - Имена на JS файлове от плъгина
+- "econt" или "Econt"
+- "iframe"
+- Имена на JS файлове от плъгина
 
 4. **Тествайте взаимодействието с формата**
    - Попълнете формата за поръчка
@@ -162,22 +184,22 @@
    - Отворете Developer Tools: F12 или Ctrl+Shift+I (Windows/Linux), Cmd+Option+I (Mac)
    - Уверете се, че сте в таба "Elements" или "Inspector"
 
-2. **Потърсете елемент с ID #place_iframe_here**
+2. **Потърсете елемент с ID #place_iframe_here или Class .econt-portal-container**
    - Натиснете Ctrl+F (Windows/Linux) или Cmd+F (Mac)
-   - Въведете: `place_iframe_here`
+   - Въведете: `place_iframe_here` / `econt-portal-container`
    - Натиснете Enter
 
 3. **Потвърдете, че елементът съществува**
 
 ✅ **Ако елементът е намерен:**
-   - Ще бъде осветен в HTML кода
-   - Трябва да изглежда така: `<div id="place_iframe_here"></div>`
+- Ще бъде осветен в HTML кода
+- Трябва да изглежда така: `<div id="place_iframe_here"></div>` / `<div class="econt-portal-container"></div>`
 
 ❌ **Ако елементът НЕ е намерен:**
-   - Ще видите "0 of 0" или "Not found"
-   - Това означава, че контейнерът липсва
-   - Плъгинът няма къде да зареди своето съдържание
-   - **Това е КРИТИЧЕН проблем!**
+- Ще видите "0 of 0" или "Not found"
+- Това означава, че контейнерът липсва
+- Плъгинът няма къде да зареди своето съдържание
+- **Това е КРИТИЧЕН проблем!**
 
 ---
 
@@ -191,6 +213,8 @@
 
 1. Отидете в **Продукти → Всички продукти**
 
+📸 ![Products List](https://raw.githubusercontent.com/econt/econt-woo-opc-plugin/main/extracted_images/Products.png)
+
 2. **Изберете продукт за проверка**
    - Кликнете върху името на продукта или "Edit"
    - Намерете секцията "Product data"
@@ -200,13 +224,15 @@
    - Намерете полето "Weight (kg)"
    - Проверете дали има въведена стойност
 
+📸 ![Product Weight Field](https://raw.githubusercontent.com/econt/econt-woo-opc-plugin/main/extracted_images/Product-weight.png)
+
 ❌ **Ако полето е празно - това е ПРОБЛЕМ!**
 
 **Примери за правилни стойности:**
-   - 0.5 (за 500 грама)
-   - 1.25 (за 1 кг и 250 грама)
-   - 0.1 (за 100 грама)
-   - 15 (за 15 килограма)
+- 0.5 (за 500 грама)
+- 1.25 (за 1 кг и 250 грама)
+- 0.1 (за 100 грама)
+- 15 (за 15 килограма)
 
 4. **Проверете размерите (опционално)**
    - Dimensions - Length × Width × Height
@@ -214,11 +240,11 @@
    - Особено важни за обемни, но леки продукти
 
 **📊 Масова проверка:**
-   - Върнете се в Продукти → Всички продукти
-   - Кликнете "Screen Options" в горния десен ъгъл
-   - Отметнете checkbox-а "Weight"
-   - Вече ще видите колона "Weight" в таблицата
-   - Прегледайте кои продукти имат празна колона
+- Върнете се в Продукти → Всички продукти
+- Кликнете "Screen Options" в горния десен ъгъл
+- Отметнете checkbox-а "Weight"
+- Вече ще видите колона "Weight" в таблицата
+- Прегледайте кои продукти имат празна колона
 
 **🔀 Вариативни продукти:**
 
@@ -231,10 +257,10 @@
 ❗ **ВАЖНО:** Проверете теглото на ВСЯКА вариация поотделно!
 
 **🧪 Тестване на калкулацията:**
-   - Добавете продукт с известно тегло в количката
-   - Отидете на страницата Checkout
-   - Изберете доставка с Еконт
-   - Проверете дали се показва цена за доставка
+- Добавете продукт с известно тегло в количката
+- Отидете на страницата Checkout
+- Изберете доставка с Еконт
+- Проверете дали се показва цена за доставка
 
 ---
 
@@ -288,36 +314,12 @@ echo $plugin_data['Version'];
 - Няма актуализиране на цената при промяна на адреса
 - Показва "Calculating..." но не се обновява
 
-#### Възможни причини и решения:
-
-**🔍 Проблем: Липсващо тегло на продуктите**
-```php
-// Проверете теглата на продуктите в количката
-foreach (WC()->cart->get_cart() as $cart_item) {
-    $product = $cart_item['data'];
-    $weight = $product->get_weight();
-    
-    if (empty($weight)) {
-        echo "Продукт {$product->get_name()} няма тегло!";
-    }
-}
-```
-
 **Решение:**
 - Редактирайте всички продукти
 - Задайте тегло в kg (напр. 0.5 за 500г)
 - Запазете промените
 
 **🔍 Проблем: Грешни API данни**
-```php
-// Тествайте API връзката
-$econt = DWEH();
-$response = wp_remote_get($econt->get_service_url() . 'test-connection.php');
-
-if (is_wp_error($response)) {
-    echo 'API грешка: ' . $response->get_error_message();
-}
-```
 
 **Решение:**
 - Проверете Store ID и Private Key в настройките
@@ -350,39 +352,6 @@ console.log('Econt calculator loaded:', typeof EcontCalculator !== 'undefined');
 
 *Проверете дали се показват Econt колони в админ панела за поръчки*
 
-#### Диагностика:
-```php
-// Проверете дали Cash on Delivery е активиран
-$cod_enabled = get_option('woocommerce_cod_settings')['enabled'];
-echo 'COD активиран: ' . ($cod_enabled === 'yes' ? 'Да' : 'Не');
-
-// Проверете API лимитите
-$api_response = wp_remote_get($econt->get_service_url() . 'api-status.php');
-```
-
-#### Решения:
-
-**✅ Активирайте Cash on Delivery:**
-1. WooCommerce → Настройки → Payments
-2. Намерете "Cash on delivery"
-3. Кликнете "Set up" и активирайте
-
-**✅ Проверете API лимитите:**
-- Свържете се с Econt за увеличаване на лимитите
-- Проверете дали Store ID не е блокиран
-
-**✅ Валидирайте данните на поръчката:**
-```php
-// Проверете задължителните полета
-$required_fields = ['billing_first_name', 'billing_last_name', 'billing_phone', 'shipping_address_1'];
-
-foreach ($required_fields as $field) {
-    if (empty($order->get_meta($field))) {
-        echo "Липсва поле: {$field}";
-    }
-}
-```
-
 ### 3. Блоковият checkout не работи
 
 #### Симптоми:
@@ -391,26 +360,9 @@ foreach ($required_fields as $field) {
 - Iframe не се зарежда
 - Econt полетата не се показват правилно
 
-#### Диагностика:
-```php
-// Проверете дали страницата използва блокове
-if (is_using_block_checkout()) {
-    echo 'Използва блокови checkout';
-} else {
-    echo 'Използва класически checkout';
-}
-
-// Проверете дали checkout блока е правилно конфигуриран
-$checkout_page = get_post(wc_get_page_id('checkout'));
-if (has_block('woocommerce/checkout', $checkout_page->post_content)) {
-    echo 'Checkout блокът е намерен';
-}
-```
-
 #### Решения:
 
-**✅ Обновете WooCommerce:**
-- Минимална версия: 9.0
+**✅ Обновете Плъгина:**
 - Препоръчително: Най-новата версия
 
 **✅ Проверете блоковата структура:**
@@ -418,9 +370,9 @@ if (has_block('woocommerce/checkout', $checkout_page->post_content)) {
 <!-- Правилна структура на checkout страницата -->
 <!-- wp:woocommerce/checkout -->
 <div class="wp-block-woocommerce-checkout">
-    <!-- wp:woocommerce/checkout-shipping-address-block -->
-    <!-- wp:woocommerce/checkout-shipping-method-block -->
-    <!-- wp:woocommerce/checkout-payment-block -->
+   <!-- wp:woocommerce/checkout-shipping-address-block -->
+   <!-- wp:woocommerce/checkout-shipping-method-block -->
+   <!-- wp:woocommerce/checkout-payment-block -->
 </div>
 <!-- /wp:woocommerce/checkout -->
 ```
@@ -458,58 +410,7 @@ wp_cache_flush();
 wp_cli('wc tool run regenerate_product_lookup_tables --user=admin');
 ```
 
-### 4. API Connection Failed
-
-#### Симптоми:
-- "API connection failed" в настройките
-- Timeout грешки в лога
-- SSL certificate грешки
-
-#### Решения:
-
-**✅ Firewall настройки:**
-- Whitelist IP адресите на Econt API
-- Разрешете изходящи HTTPS заявки на порт 443
-
-**✅ SSL/TLS настройки:**
-```php
-// Проверете SSL поддръжката
-if (function_exists('curl_version')) {
-    $curl_info = curl_version();
-    echo 'cURL версия: ' . $curl_info['version'];
-    echo 'SSL версия: ' . $curl_info['ssl_version'];
-}
-
-// Тест със различни SSL настройки
-$args = array(
-    'sslverify' => true,
-    'timeout' => 30,
-    'user-agent' => 'WordPress/' . get_bloginfo('version') . '; ' . home_url()
-);
-```
-
-**✅ Proxy конфигурация:**
-```php
-// Ако използвате proxy
-add_filter('http_request_args', 'configure_proxy_for_econt', 10, 2);
-function configure_proxy_for_econt($args, $url) {
-    if (strpos($url, 'delivery.econt.com') !== false) {
-        $args['proxy'] = 'your-proxy:port';
-        $args['proxy_username'] = 'username';
-        $args['proxy_password'] = 'password';
-    }
-    return $args;
-}
-```
-
-### 5. Performance проблеми
-
-#### Симптоми:
-- Бавно зареждане на checkout
-- Timeout при калкулиране на цени
-- Високо CPU използване
-
-## 6. Ръчна синхронизация на поръчки към Еконт (от версия 3.0.1)
+## 4. Ръчна синхронизация на поръчки към Еконт (от версия 3.0.1)
 
 Във версия **3.0.1** е добавена нова функционалност, която позволява **ръчно изпращане на избрани поръчки към Еконт** (синхронизация).  
 Тази опция е полезна, ако:
